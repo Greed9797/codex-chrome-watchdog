@@ -1,0 +1,7 @@
+.DS_Store
+.codex/
+*.tmp.*
+*.log
+*.state.json
+.env
+.env.*
